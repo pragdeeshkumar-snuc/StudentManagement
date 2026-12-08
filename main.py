@@ -1,0 +1,19 @@
+import student
+student.display_students()
+
+n=2
+
+user_in=""
+while n>0:
+	user_in = int(input("Enter the choice: 1.Add, 2.Display, 3.Search, 4.Exit: "))
+	match user_in:
+		case 1:
+			student.add_student()
+		case 2:
+			student.display_students()
+		case 3:
+			student.search_student()
+		case 4:
+			break
+		case _:
+			print("Invalid choice")
