@@ -36,5 +36,17 @@ def delete_student():
 		print(stud)
 	else:
 		print("Successfully removed the student with id:", user_in1)
+		
+def update_student():
+	user_in1= int(input("Enter the students id: "))
+	
+	stud = d.get(user_in1, "Student Not found")
+	
+	if stud != "Student Not found":
+		user_in2 = input("Renter name age gender: ")
+		inp = user_in2.split()
+		d[int(inp[0])] = {"name": inp[1], "age": int(inp[2]), "gender": inp[3]}
+	else:
+		print(stud)
 
 
