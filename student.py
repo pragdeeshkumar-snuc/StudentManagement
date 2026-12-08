@@ -7,6 +7,8 @@ def add_student():
 	d[int(inp[0])] = {"name": inp[1], "age": int(inp[2]), "gender": inp[3]}
 	print(d)
 	
+	validate_student(inp[1], int(inp[2]), inp[3])
+	
 def display_students():
 	for k,v in d.items():
 		print(f"Id: {k}")
@@ -49,4 +51,23 @@ def update_student():
 	else:
 		print(stud)
 
+def validate_student(name, age, gender):
+	is_valid = True
+	if name=="":
+		print("Invalid student name")
+		return False
+		is_valid = False
+	if (age < 17 or age > 30):
+		print("Invalid age")
+		return False
+		is_valid = False
+	if gender=="":
+		print("Invalid gender")
+		return False
+		is_valid = False
+		
+	if is_valid:
+		print("Student details are valid")
+		return True
+	
 
