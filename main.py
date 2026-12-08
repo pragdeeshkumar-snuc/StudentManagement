@@ -6,7 +6,7 @@ n=2
 
 user_in=""
 while n>0:
-	user_in = int(input("Enter the choice: 1.Add, 2.Display, 3.Search, 4.Exit: "))
+	user_in = int(input("Enter the choice: 1.Add, 2.Display, 3.Search, 4.Delete, 5.Exit: "))
 	match user_in:
 		case 1:
 			student.add_student()
@@ -15,6 +15,8 @@ while n>0:
 		case 3:
 			student.search_student()
 		case 4:
+			student.delete_student()
+		case 5:
 			break
 		case _:
 			print("Invalid choice")

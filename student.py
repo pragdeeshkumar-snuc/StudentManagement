@@ -26,4 +26,15 @@ def search_student():
 		print("\n")
 	else:
 		print(stud)
+		
+def delete_student():
+	user_in1= int(input("Enter the students id: "))
+	
+	stud = d.pop(user_in1, "Student Not found")
+	
+	if stud == "Student Not found":
+		print(stud)
+	else:
+		print("Successfully removed the student with id:", user_in1)
+
 
