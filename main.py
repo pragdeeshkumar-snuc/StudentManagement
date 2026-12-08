@@ -1,4 +1,5 @@
 import student
+print("Welcome to Student Management System")
 student.display_students()
 
 n=2
